@@ -1,0 +1,52 @@
+{"frames": [
+
+{
+	"filename": "chara/cust1",
+	"frame": {"x":2,"y":2,"w":113,"h":184},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":113,"h":184},
+	"sourceSize": {"w":113,"h":184}
+},
+{
+	"filename": "chara/cust2",
+	"frame": {"x":2,"y":188,"w":108,"h":169},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":108,"h":169},
+	"sourceSize": {"w":108,"h":169}
+},
+{
+	"filename": "chara/cust3",
+	"frame": {"x":2,"y":359,"w":107,"h":174},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":107,"h":174},
+	"sourceSize": {"w":107,"h":174}
+},
+{
+	"filename": "chara/cust4",
+	"frame": {"x":2,"y":717,"w":102,"h":172},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":102,"h":172},
+	"sourceSize": {"w":102,"h":172}
+},
+{
+	"filename": "chara/cust5",
+	"frame": {"x":2,"y":535,"w":106,"h":180},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":106,"h":180},
+	"sourceSize": {"w":106,"h":180}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "chara.png",
+	"format": "RGBA8888",
+	"size": {"w":117,"h":891},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:2fb633256d037ec98816614db35ec252:ec95fc38ace59dda1252cd71646ecafc:3649bcf221a27a1dfd6eb75f5c1a0141$"
+}
+}
